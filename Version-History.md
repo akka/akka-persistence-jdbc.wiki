@@ -1,5 +1,12 @@
 # Version History
 
+## 1.2.0 (2015-10-02)
+ - Compatibility with Akka 2.4.0
+ - Akka 2.4.0-RC3 -> 2.4.0
+ - scalikejdbc 2.2.7 -> 2.2.8
+ - No obvious optimalizations are applied, and no schema refactorings are needed (for now)
+ - Fully backwards compatible with akka-persistence-jdbc v1.1.8's schema and configuration 
+
 ## 1.2.0-RC3 (2015-09-17) 
  - Compatibility with Akka 2.4.0-RC3
  - No obvious optimalizations are applied, and no schema refactorings are needed (for now)
