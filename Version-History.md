@@ -1,6 +1,6 @@
 # Version History
 
-# Akka 2.4.xx
+# Akka 2.4.x
 ## 1.2.1 (2015-10-12) 
  - Merged PR #27 Andrey [Kouznetsov](https://github.com/prettynatty) don't fail on asyncWrite with empty messages, thanks! 
 
