@@ -26,6 +26,11 @@
  - Fully backwards compatible with akka-persistence-jdbc v1.1.8's schema and configuration 
 
 # Akka 2.3.x
+## 1.1.9 (2015-10-12)
+ - scala 2.10.5 -> 2.10.6
+ - akka 2.3.13 -> 2.3.14
+ - scalikejdbc 2.2.7 -> 2.2.8
+
 ## 1.1.8 (2015-09-04)
  - Compatibility with Akka 2.3.13
  - Akka 2.3.12 -> 2.3.13
