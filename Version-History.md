@@ -1,5 +1,9 @@
 # Version History
 
+# Akka 2.4.xx
+## 1.2.1 (2015-10-12) 
+ - Merged PR #27 Andrey [Kouznetsov](https://github.com/prettynatty) don't fail on asyncWrite with empty messages, thanks! 
+
 ## 1.2.0 (2015-10-02)
  - Compatibility with Akka 2.4.0
  - Akka 2.4.0-RC3 -> 2.4.0
@@ -21,6 +25,7 @@
  - Use the following library dependency: "com.github.dnvriend" %% "akka-persistence-jdbc" % "1.2.0-RC2"
  - Fully backwards compatible with akka-persistence-jdbc v1.1.8's schema and configuration 
 
+# Akka 2.3.x
 ## 1.1.8 (2015-09-04)
  - Compatibility with Akka 2.3.13
  - Akka 2.3.12 -> 2.3.13
