@@ -5,7 +5,7 @@
  - Merged PR #28 [Andrey Kouznetsov](https://github.com/prettynatty) Removing Unused ExecutionContext, thanks!
 
 ## 1.2.1 (2015-10-12) 
- - Merged PR #27 Andrey [Kouznetsov](https://github.com/prettynatty) don't fail on asyncWrite with empty messages, thanks! 
+ - Merged PR #27 [Andrey Kouznetsov](https://github.com/prettynatty) don't fail on asyncWrite with empty messages, thanks! 
 
 ## 1.2.0 (2015-10-02)
  - Compatibility with Akka 2.4.0
