@@ -1,5 +1,3 @@
-# Version History
-
 # Akka 2.4.x
 ## 1.2.2 (2015-10-14)
  - Merged PR #28 [Andrey Kouznetsov](https://github.com/prettynatty) Removing Unused ExecutionContext, thanks!
