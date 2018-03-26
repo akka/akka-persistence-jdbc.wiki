@@ -248,7 +248,7 @@ Changes since v2.4.18.2
   - This is a feature, configuration and (maybe) API breaking release when you rely on the DAO's, my apologies.
   - Killed some [feature-creep], this will result in a better design of the plugin.
     - Removed support for the Varchar (base64/text based serialization),
-    - Removed support for the in-memory storage, please use the [akka.persistence-inmemory][inmemory] plugin,
+    - Removed support for the in-memory storage, please use the [akka.persistence-inmemory](https://github.com/dnvriend/akka-persistence-inmemory) plugin,
     - Removed the queries `eventsByPersistenceIdAndTag` and `currentEventsByPersistenceIdAndTag` as they are not supported by Akka natively and can be configured by filtering the event stream.
   - Implemented async queries, fixes issue #53 All async queries do not work as expected
   - Implemented akka persistence plugin scoping strategy, fixes issue #42 Make it possible to have multiple instances of the plugin (configured differently)
@@ -373,7 +373,7 @@ Changes since v2.4.18.2
  - Support for the `allPersistenceIds` live query
 
 ## 2.0.0 (2016-01-16)
- - A complete rewrite using [slick][slick] as the database backend, breaking backwards compatibility in a big way.
+ - A complete rewrite using [slick](http://slick.lightbend.com/) as the database backend, breaking backwards compatibility in a big way.
 
 ## 1.2.2 (2015-10-14)
  - Merged PR #28 [Andrey Kouznetsov](https://github.com/prettynatty) Removing Unused ExecutionContext, thanks!
