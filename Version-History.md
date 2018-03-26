@@ -1,3 +1,73 @@
+# Akka 2.5.x
+
+## 3.2.0 (2018-01-22)
+For use with Akka 2.5.x only, please use the 2.8.0 release for Akka 2.4 
+
+Changes since v3.1.0
+  - Added possibility for physical deletion of marked journal messages.
+    To physically delete events `jdbc-journal.logicalDelete` setting should be set to `false`.
+  - Akka 2.5.8 -> 2.5.9
+  - Merged #139. Thanks to [Dmitriy Zakomirnyi][dmi3zkm].
+
+## 3.1.0 (2017-12-20)
+For use with Akka 2.5.x only, please use the 2.8.0 release for Akka 2.4 
+
+Changes since v3.0.1
+  - The internal events by tag implementation could perform poorly in some special cases, this has been resolved. (see #155)
+  - EventsByTag queries are now executed more efficiently by avoiding re-querying data (see #149)
+  - The eventsByTag and currentEventsByTag queries are now documented (in scaladoc) to explain the guarantees offered by this plugin (and its caveats).
+  - Removed dependency on JournalRow in ReadJournalDao.
+    This is a breaking change for everyone who implements a custom ReadJournalDao.
+  - Updated Scala versions to 2.12.4 / 2.11.12
+  - Akka 2.5.6 -> 2.5.8
+  - Merged #139, #140, #141, #143, #145, #146, #148, #14, #152, #153, #154, #157, #158. Thanks to
+    [Renato Cavalcanti][renatocaval], [Ruud Welling][WellingR], [Sean Sullivan][sullis].
+
+## 3.0.1 (2017-10-27)
+For use with Akka 2.5.x only, please use the 2.8.0 release for Akka 2.4 
+
+Changes since v3.0.0
+  - Align JournalTables with the sql schemas (issue #130)
+  - Current events by tag fix (issue #124)
+  - fixes for max ordering jump (issue #126)
+  - Allow configuration of ask timeout when querying maxOrdering (issue #123)
+  - Cache dependencies in Travis CI.
+  - sbt-release 1.0.6
+  - Akka 2.5.4 -> 2.5.6
+  - Merged PRs #122, #127, #128, #129, #132, #133, #135. Thanks to [Jimin Hsieh][jiminhsieh],
+    [Renato Cavalcanti][renatocaval], [Sean Sullivan][sullis],
+    [Ruud Welling][WellingR], [Adam Chaulk](acchaulk).
+
+## 3.0.0 (2017-08-29)
+Changes since v2.5.2.0
+  - Akka 2.5 release only, please use the 2.7.x release for Akka 2.4 
+  - EventsByTag query treats the offset as exclusive instead of inclusive. **This is a breaking change!** All users of
+    the eventsByTag query can now reuse the `Offset` from the last received `EventEnvelope` to resume the query.
+  - The database schemas have been updated with an extra index to improve the eventsByTag query performance
+  - Fixed bug in eventsByTag and currentEventsByTag query, which could case some event to be skipped
+  - Implemented batch writing for the journal which results in better throughput.
+  - The reference config no longer contains environment specific defaults such as the slick profile and the databas url.
+    Instead, the reference config documents how to configure these. 
+  - Fixed a potential issue where actors could retrieve their latest sequence number too early upon restart.
+  - Slick 3.2.0 -> 3.2.1 (Note: Slick 3.2.1 is not binary compatible with 3.2.0)
+  - Akka 2.5.2 -> 2.5.4
+  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh][jiminhsieh],
+    [Renato Cavalcanti][renatocaval], [Frederic Gendebien][frederic-gendebien], [Sean Sullivan][sullis],
+    [Ruud Welling][WellingR], [Sarah Gerweck][sarahgerweck].
+
+
+## 2.5.2.0 (2017-06-09)
+  - Merged PR #105 [aenevala][aenevala] Added support for event adapters on query side for 2.5.2.0, thanks!
+  - Akka 2.5.1 -> 2.5.2
+
+## 2.5.1.0 (2017-05-03)
+  - Akka 2.5.0 -> 2.5.1
+
+## 2.5.0.0 (2017-04-13)
+  - Merged PR #97 [Dan Di Spaltro][dispalt] Update to akka-2.5.0-RC2, thanks!
+  - Akka 2.5.0-RC2 -> Akka 2.5.0
+
+
 # Akka 2.4.x
 
 ## 2.8.0 (2017-10-27)
