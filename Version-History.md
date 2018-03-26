@@ -1,3 +1,5 @@
+**Note** This page shows release info about old releases only. New release notes can be found [here](https://github.com/dnvriend/akka-persistence-jdbc/releases).
+
 # Akka 2.5.x
 
 ## 3.2.0 (2018-01-22)
