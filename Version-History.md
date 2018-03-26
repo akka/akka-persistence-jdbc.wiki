@@ -9,7 +9,7 @@ Changes since v3.1.0
   - Added possibility for physical deletion of marked journal messages.
     To physically delete events `jdbc-journal.logicalDelete` setting should be set to `false`.
   - Akka 2.5.8 -> 2.5.9
-  - Merged #139. Thanks to [Dmitriy Zakomirnyi](dmi3zkm).
+  - Merged #139. Thanks to [Dmitriy Zakomirnyi](https://github.com/dmi3zkm).
 
 ## 3.1.0 (2017-12-20)
 For use with Akka 2.5.x only, please use the 2.8.0 release for Akka 2.4 
@@ -23,7 +23,7 @@ Changes since v3.0.1
   - Updated Scala versions to 2.12.4 / 2.11.12
   - Akka 2.5.6 -> 2.5.8
   - Merged #139, #140, #141, #143, #145, #146, #148, #14, #152, #153, #154, #157, #158. Thanks to
-    [Renato Cavalcanti](renatocaval), [Ruud Welling](WellingR), [Sean Sullivan](sullis).
+    [Renato Cavalcanti](http://github.com/renatocaval), [Ruud Welling](http://github.com/wellingr), [Sean Sullivan](http://github.com/sullis).
 
 ## 3.0.1 (2017-10-27)
 For use with Akka 2.5.x only, please use the 2.8.0 release for Akka 2.4 
@@ -36,9 +36,9 @@ Changes since v3.0.0
   - Cache dependencies in Travis CI.
   - sbt-release 1.0.6
   - Akka 2.5.4 -> 2.5.6
-  - Merged PRs #122, #127, #128, #129, #132, #133, #135. Thanks to [Jimin Hsieh](jiminhsieh),
-    [Renato Cavalcanti](renatocaval), [Sean Sullivan](sullis),
-    [Ruud Welling](WellingR), [Adam Chaulk](acchaulk).
+  - Merged PRs #122, #127, #128, #129, #132, #133, #135. Thanks to [Jimin Hsieh](http://github.com/jiminhsieh),
+    [Renato Cavalcanti](http://github.com/renatocaval), [Sean Sullivan](http://github.com/sullis),
+    [Ruud Welling](http://github.com/wellingr), [Adam Chaulk](https://github.com/acchaulk).
 
 ## 3.0.0 (2017-08-29)
 Changes since v2.5.2.0
@@ -53,20 +53,20 @@ Changes since v2.5.2.0
   - Fixed a potential issue where actors could retrieve their latest sequence number too early upon restart.
   - Slick 3.2.0 -> 3.2.1 (Note: Slick 3.2.1 is not binary compatible with 3.2.0)
   - Akka 2.5.2 -> 2.5.4
-  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh](jiminhsieh),
-    [Renato Cavalcanti](renatocaval), [Frederic Gendebien](frederic-gendebien), [Sean Sullivan](sullis),
-    [Ruud Welling](WellingR), [Sarah Gerweck](sarahgerweck).
+  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh](http://github.com/jiminhsieh),
+    [Renato Cavalcanti](http://github.com/renatocaval), [Frederic Gendebien](http://github.com/frederic-gendebien), [Sean Sullivan](http://github.com/sullis),
+    [Ruud Welling](http://github.com/wellingr), [Sarah Gerweck](http://github.com/sarahgerweck).
 
 
 ## 2.5.2.0 (2017-06-09)
-  - Merged PR #105 (aenevala)(aenevala) Added support for event adapters on query side for 2.5.2.0, thanks!
+  - Merged PR #105 [aenevala](https://github.com/aenevala) Added support for event adapters on query side for 2.5.2.0, thanks!
   - Akka 2.5.1 -> 2.5.2
 
 ## 2.5.1.0 (2017-05-03)
   - Akka 2.5.0 -> 2.5.1
 
 ## 2.5.0.0 (2017-04-13)
-  - Merged PR #97 [Dan Di Spaltro](dispalt) Update to akka-2.5.0-RC2, thanks!
+  - Merged PR #97 [Dan Di Spaltro](https://github.com/dispalt) Update to akka-2.5.0-RC2, thanks!
   - Akka 2.5.0-RC2 -> Akka 2.5.0
 
 
@@ -83,9 +83,9 @@ Changes since v2.7.0
   - fixes for max ordering jump (issue #126)
   - Allow configuration of ask timeout when querying maxOrdering (issue #123)
   - sbt-release 1.0.6
-  - Merged PRs #122, #127, #128, #129, #132, #133. Thanks to [Jimin Hsieh](jiminhsieh),
-    [Renato Cavalcanti](renatocaval), [Sean Sullivan](sullis),
-    [Ruud Welling](WellingR), [Adam Chaulk](acchaulk).
+  - Merged PRs #122, #127, #128, #129, #132, #133. Thanks to [Jimin Hsieh](http://github.com/jiminhsieh),
+    [Renato Cavalcanti](http://github.com/renatocaval), [Sean Sullivan](http://github.com/sullis),
+    [Ruud Welling](http://github.com/wellingr), [Adam Chaulk](https://github.com/acchaulk).
 
 ## 2.7.0 (2017-08-29)
 Changes since v2.4.18.2
@@ -98,20 +98,20 @@ Changes since v2.4.18.2
   - Fixed a potential issue where actors could retrieve their latest sequence number too early upon restart.
   - Slick 3.2.0 -> 3.2.1 (Note: Slick 3.2.1 is not binary compatible with 3.2.0)
   - Akka 2.4.18 -> 2.4.20
-  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh](jiminhsieh),
-    [Renato Cavalcanti](renatocaval), [Frederic Gendebien](frederic-gendebien), [Sean Sullivan](sullis),
-    [Ruud Welling](WellingR), [Sarah Gerweck](sarahgerweck).
+  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh](http://github.com/jiminhsieh),
+    [Renato Cavalcanti](http://github.com/renatocaval), [Frederic Gendebien](http://github.com/frederic-gendebien), [Sean Sullivan](http://github.com/sullis),
+    [Ruud Welling](http://github.com/wellingr), [Sarah Gerweck](http://github.com/sarahgerweck).
 
 
 ## 2.4.18.2 (2017-06-09)
   - Fixed Issue #106 'JdbcReadJournal in javadsl does not support CurrentEventsByTagQuery2 and EventsByTagQuery2'
 
 ## 2.4.18.1 (2017-06-04)
-  - Merged PR #103 (aenevala)(aenevala) Added support for event adapters on query side, thanks!
+  - Merged PR #103 [aenevala](https://github.com/aenevala) Added support for event adapters on query side, thanks!
 
 ## 2.4.18.0 (2017-05-03)
   - Akka 2.4.17 -> 2.4.18
-  - Merged PR #88 [Andrey Kouznetsov](kouznetsov) Compiled inserts, thanks!
+  - Merged PR #88 [Andrey Kouznetsov](https://github.com/prettynatty) Compiled inserts, thanks!
   - Tweaked threads, maxConnections and minConnections to leverage [slick issue #1461 - fixes issue 1274: Slick deadlock](https://github.com/slick/slick/pull/1461)
 
 ## 2.4.17.1 (2017-02-24)
@@ -133,8 +133,8 @@ Changes since v2.4.18.2
   - Akka 2.4.16 -> 2.4.17
 
 ## 2.6.12-3.2.0-M2 (2016-12-21)
-  - Special thanks to (joseblas)(joseblas) for PR #85: Slick 3.2.0-M1 migration, thanks!
-  - Special thanks to [Timothy Klim](timothyklim) for PR #86: Upgrade slick to 3.2.0-M2, thanks!
+  - Special thanks to [joseblas](https://github.com/joseblas) for PR #85: Slick 3.2.0-M1 migration, thanks!
+  - Special thanks to [Timothy Klim](https://github.com/TimothyKlim) for PR #86: Upgrade slick to 3.2.0-M2, thanks!
   - Slick 3.2.0-M2 test release
   - Scala 2.11.8 and 2.12.1 build
   - Only availabe on Bintray's JCenter
@@ -148,7 +148,7 @@ Changes since v2.4.18.2
   - Akka 2.4.14 -> 2.4.16
 
 ## 2.6.11 (2016-12-09)
-  - Merged PR #3 [Sergey Kisel](skisel) - Freeslick support to use it with Oracle, thanks!
+  - Merged PR #3 [Sergey Kisel](https://github.com/skisel) - Freeslick support to use it with Oracle, thanks!
 
 ## 2.6.10 (2016-11-22)
   - Akka 2.4.13 -> 2.4.14
@@ -158,7 +158,7 @@ Changes since v2.4.18.2
 
 ## 2.6.8 (2016-11-03)
   - Akka 2.4.10 -> 2.4.12
-  - Fixed 'Snapshot storage BLOB handling' by [Sergey Kisel](skisel), thanks!
+  - Fixed 'Snapshot storage BLOB handling' by [Sergey Kisel](https://github.com/skisel), thanks!
   - Filter out events that have already been deleted.
   - Removed the _non-official_ and __never-to-be-used__ bulk loading interface.
   - Support for the new queries `CurrentEventsByTagQuery2` and `EventsByTagQuery2`, please read the akka-persistence-query documentation to see what has changed.
@@ -166,12 +166,12 @@ Changes since v2.4.18.2
   - There is no support for the `akka.persistence.query.TimeBasedUUID` offset type. When used, akka-persistence-jdbc will throw an IllegalArgumentException if offered to the read-journal.
 
 ## 2.6.7 (2016-09-07)
-  - Merged PR #75 (jroper)(jroper) - Removed binary dependency on slick-extensions, thanks!
+  - Merged PR #75 [jroper](https://github.com/jroper) - Removed binary dependency on slick-extensions, thanks!
   - Please note, slick-extensions 3.1.0 are open source, but the license didn't change, so you cannot use it for free, you still need a [Lightbend Subscription](https://www.lightbend.com/platform/subscription).
   - Akka 2.4.9 -> 2.4.10
 
 ## 2.6.6 (2016-08-22)
-  - Merged PR #66 (monktastic)(monktastic), eventsByPersistenceId should terminate when toSequenceNr is reached, thanks!
+  - Merged PR #66 [monktastic](https://github.com/monktastic), eventsByPersistenceId should terminate when toSequenceNr is reached, thanks!
 
 ## 2.6.5 (2016-08-20)
   - Akka 2.4.9-RC2 -> 2.4.9
@@ -183,10 +183,10 @@ Changes since v2.4.18.2
   - Akka 2.4.8 -> 2.4.9-RC1
 
 ## 2.6.4 (2016-07-30)
-  - Merged PR #62 [jtysper](jtysper), Fix Oracle support, thanks!
+  - Merged PR #62 [jtysper](https://github.com/jtysper), Fix Oracle support, thanks!
 
 ## 2.6.3 (2016-07-27)
-  - Merged PR #61 [Nikolay Tatarinov](rockjam), Sql optimizations, thanks!
+  - Merged PR #61 [Nikolay Tatarinov](https://github.com/rockjam), Sql optimizations, thanks!
 
 ## 2.6.2 (2016-07-26)
   - Fix for issue #60 where an immutable.Vector was trying to be matched by the serializer in TrySeq stage.
@@ -202,7 +202,7 @@ Changes since v2.4.18.2
 ## 2.6.0 (2016-07-17)
   - Removed the `deleted_to` and `created` columns of the `journal` table to become compatible with
    `akka-persistence-query` spec that states that all messages should be replayed, even deleted ones
-  - New schema's are available for [postgres](postgres-schema), [mysql](mysql-schema) and [h2](h2-schema)
+  - New schema's are available for [postgres](https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/postgres/postgres-schema.sql), [mysql](https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/mysql/mysql-schema.sql) and [h2](https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/h2/h2-schema.sql)
   - No need for Query Publishers with the new akka-streams API
   - Codacy code cleanup
   - There is still no support for Oracle since the addition of the ordering SERIAL column which Oracle does not support. Help to add Oracle support is appreciated.
@@ -220,10 +220,10 @@ Changes since v2.4.18.2
   - Known issue: will not work on Oracle (yet).
 
 ## 2.4.1 (2016-06-20)
-  - Merged PR #57 [Filipe Cristóvão](fcristovao), Added support for the H2 database, thanks!  
+  - Merged PR #57 [Filipe Cristóvão](https://github.com/fcristovao), Added support for the H2 database, thanks!  
 
 ## 2.4.0 (2016-06-19)
-  - Merged PR #55 [Filipe Cristóvão](fcristovao), Redesign of the serializer/deserializer to make it possible to override it to implement your own serialization strategy, thanks!  
+  - Merged PR #55 [Filipe Cristóvão](https://github.com/fcristovao), Redesign of the serializer/deserializer to make it possible to override it to implement your own serialization strategy, thanks!  
   - This is potentially a breaking change for users that implement there own DAO or extend and override some of the features of the default one:
     1. The DAO package has been change from `akka.persistence.jdbc.dao.bytea` to `akka.persistence.jdbc.dao.bytea.journal`
     2. The DAOs constructor has changed from (db: Database, profile: JdbcProfile, cfg: JournalConfig) to (db: Database, profile: JdbcProfile, cfg: JournalConfig, serialization: Serialization), so it gets the akka.serialization.Serialization injected.
@@ -254,7 +254,7 @@ Changes since v2.4.18.2
   - Implemented akka persistence plugin scoping strategy, fixes issue #42 Make it possible to have multiple instances of the plugin (configured differently)
 
 ## 2.2.25 (2016-06-08)
-  - Merged PR #54 [Charith Ellawala](ellawala) Honour the schemaName setting for the snapshot table, thanks!
+  - Merged PR #54 [Charith Ellawala](https://github.com/charithe) Honour the schemaName setting for the snapshot table, thanks!
   - Compiling for Java 8 as Akka 2.4.x dropped support for Java 6 and 7 and only works on Java 8 and above  
 
 ## 2.2.24 (2016-06-05)
@@ -264,7 +264,7 @@ Changes since v2.4.18.2
   - Akka 2.4.5 -> 2.4.6
 
 ## 2.2.22 (2016-05-18)
-  - Merged PR #52 [Gopal Shah](shah) for issue [#44 - Unable to differentiate between persistence failures and serialization issues](https://github.com/dnvriend/akka-persistence-jdbc/issues/51), thanks!
+  - Merged PR #52 [Gopal Shah](https://github.com/gopalsaob) for issue [#44 - Unable to differentiate between persistence failures and serialization issues](https://github.com/dnvriend/akka-persistence-jdbc/issues/51), thanks!
   - Akka 2.4.4 -> 2.4.5
 
 ## 2.2.21 (2016-04-30)
@@ -272,11 +272,11 @@ Changes since v2.4.18.2
   - Added dependency on HikariCP v2.4.6 for better performance and bug fixes
 
 ## 2.2.20 (2016-04-29)
-  - Merged PR #50 [Andrey Kouznetsov](kouznetsov) for issue [#44 - Leaking connections](https://github.com/dnvriend/akka-persistence-jdbc/issues/44), thanks!
+  - Merged PR #50 [Andrey Kouznetsov](https://github.com/prettynatty) for issue [#44 - Leaking connections](https://github.com/dnvriend/akka-persistence-jdbc/issues/44), thanks!
 
 ## 2.2.19 (2016-04-26)
-  - Merged PR #46 [Andrey Kouznetsov](kouznetsov) Significant performance boost by using compiled queries, thanks!
-  - Merged PR #47 [Andrey Kouznetsov](kouznetsov) Ability to get Database instance from JNDI, thanks!
+  - Merged PR #46 [Andrey Kouznetsov](https://github.com/prettynatty) Significant performance boost by using compiled queries, thanks!
+  - Merged PR #47 [Andrey Kouznetsov](https://github.com/prettynatty) Ability to get Database instance from JNDI, thanks!
   - **_Disable the async queries as they are implemented very sketchy, please use the synchronous query API with client side polling._**  
 
 ## 2.2.18 (2016-04-19)
@@ -514,61 +514,3 @@ Changes since v2.4.18.2
 
 ## 0.0.1
  - Initial commit
-
-
-[aenevala]: https://github.com/aenevala
-[dispalt]: https://github.com/dispalt
-[monktastic]: https://github.com/monktastic
-[fcristovao]: https://github.com/fcristovao
-[ellawala]: https://github.com/charithe
-[turner]: https://github.com/wwwiiilll
-[kouznetsov]: https://github.com/prettynatty
-[boldyrev]: https://github.com/bpg
-[roman]: https://github.com/romusz
-[vila]: https://github.com/miguel-vila
-[mwkohout]: https://github.com/mwkohout
-[krasser]: https://github.com/krasserm
-[shah]: https://github.com/gopalsaob
-[rockjam]: https://github.com/rockjam
-[jtysper]: https://github.com/jtysper
-[jroper]: https://github.com/jroper
-[skisel]: https://github.com/skisel
-[joseblas]: https://github.com/joseblas
-[timothyklim]: https://github.com/TimothyKlim
-[jiminhsieh]: http://github.com/jiminhsieh
-[renatocaval]: http://github.com/renatocaval
-[frederic-gendebien]: http://github.com/frederic-gendebien
-[sullis]: http://github.com/sullis
-[wellingr]: http://github.com/wellingr
-[sarahgerweck]: http://github.com/sarahgerweck
-[acchaulk]: https://github.com/acchaulk
-[dmi3zkm]: https://github.com/dmi3zkm
-
-[scalikejdbc]: http://scalikejdbc.org/
-[slick]: http://slick.typesafe.com/
-[slick-jndi]: http://slick.typesafe.com/doc/3.1.1/database.html#using-a-jndi-name
-[slick-ex]: http://slick.typesafe.com/doc/3.1.1/extensions.html
-[slick-ex-lic]: http://slick.typesafe.com/news/2016/02/01/slick-extensions-licensing-change.html
-
-[apache]: http://www.apache.org/licenses/LICENSE-2.0
-[w3c-cond]: http://www.w3.org/Consortium/cepc/
-[w3c-proc]: http://www.w3.org/Consortium/pwe/#Procedures
-[lightbend]: http://www.lightbend.com/
-
-[postgres]: http://www.postgresql.org/
-[ap-testkit]: https://github.com/krasserm/akka-persistence-testkit
-[ds]: http://docs.oracle.com/javase/8/docs/api/javax/sql/DataSource.html
-
-[ser]: http://doc.akka.io/docs/akka/current/scala/serialization.html
-[event-adapter]: http://doc.akka.io/docs/akka/current/scala/persistence.html#event-adapters-scala
-
-[inmemory]: https://github.com/dnvriend/akka-persistence-inmemory
-[postgres-application.conf]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/test/resources/postgres-application.conf
-[mysql-application.conf]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/test/resources/mysql-application.conf
-[h2-application.conf]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/test/resources/h2-application.conf
-[oracle-application.conf]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/test/resources/oracle-application.conf
-
-[postgres-schema]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/postgres/postgres-schema.sql
-[mysql-schema]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/mysql/mysql-schema.sql
-[h2-schema]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/h2/h2-schema.sql
-[oracle-schema]: https://github.com/dnvriend/akka-persistence-jdbc/blob/master/src/main/resources/schema/oracle/oracle-schema.sql
