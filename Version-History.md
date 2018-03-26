@@ -1,4 +1,308 @@
 # Akka 2.4.x
+
+## 2.8.0 (2017-10-27)
+For use with Akka 2.4.x only, please use release 3.0.1 with Akka 2.5
+
+Changes since v2.7.0
+  - **This is a breaking change!**  EventsByTag query treats the offset as exclusive instead of inclusive. All users of
+    the eventsByTag query can now reuse the `Offset` from the last received `EventEnvelope` to resume the query.
+  - Align JournalTables with the sql schemas (issue #130)
+  - Current events by tag fix (issue #124) 
+  - fixes for max ordering jump (issue #126)
+  - Allow configuration of ask timeout when querying maxOrdering (issue #123)
+  - sbt-release 1.0.6
+  - Merged PRs #122, #127, #128, #129, #132, #133. Thanks to [Jimin Hsieh][jiminhsieh],
+    [Renato Cavalcanti][renatocaval], [Sean Sullivan][sullis],
+    [Ruud Welling][WellingR], [Adam Chaulk](acchaulk).
+
+## 2.7.0 (2017-08-29)
+Changes since v2.4.18.2
+  - For use with Akka 2.4.x only, please use release 3.0.0 with Akka 2.5
+  - The database schemas have been updated with an extra index to improve the eventsByTag query performance
+  - Fixed bug in eventsByTag and currentEventsByTag query, which could case some event to be skipped
+  - Implemented batch writing for the journal which results in better throughput.
+  - The reference config no longer contains environment specific defaults such as the slick profile and the databas url.
+    Instead, the reference config documents how to configure these. 
+  - Fixed a potential issue where actors could retrieve their latest sequence number too early upon restart.
+  - Slick 3.2.0 -> 3.2.1 (Note: Slick 3.2.1 is not binary compatible with 3.2.0)
+  - Akka 2.4.18 -> 2.4.20
+  - Merged PRs #121, #120, #119, #117, #115, #114, #113, #111, #110. Thanks to [Jimin Hsieh][jiminhsieh],
+    [Renato Cavalcanti][renatocaval], [Frederic Gendebien][frederic-gendebien], [Sean Sullivan][sullis],
+    [Ruud Welling][WellingR], [Sarah Gerweck][sarahgerweck].
+
+
+## 2.4.18.2 (2017-06-09)
+  - Fixed Issue #106 'JdbcReadJournal in javadsl does not support CurrentEventsByTagQuery2 and EventsByTagQuery2'
+
+## 2.4.18.1 (2017-06-04)
+  - Merged PR #103 [aenevala][aenevala] Added support for event adapters on query side, thanks!
+
+## 2.4.18.0 (2017-05-03)
+  - Akka 2.4.17 -> 2.4.18
+  - Merged PR #88 [Andrey Kouznetsov][kouznetsov] Compiled inserts, thanks!
+  - Tweaked threads, maxConnections and minConnections to leverage [slick issue #1461 - fixes issue 1274: Slick deadlock](https://github.com/slick/slick/pull/1461)
+
+## 2.4.17.1 (2017-02-24)
+  - Slick 3.1.1 -> 3.2.0
+  - Scala 2.11.8 and 2.12.1 support
+  - The following slick profiles are supported:
+    - `slick.jdbc.PostgresProfile$`
+    - `slick.jdbc.MySQLProfile$`
+    - `slick.jdbc.H2Profile$`
+    - `slick.jdbc.OracleProfile$`
+
+## 2.4.17.0.3.2.0-RC1
+  - Slick 3.2.0-RC1 test release
+  - Akka 2.4.17
+  - Only availabe on Bintray's JCenter
+
+## 2.4.17.0 (2016-02-12)
+  - New versioning scheme; now using the version of Akka with the akka-persistence-inmemory version appended to it, starting from `.0`
+  - Akka 2.4.16 -> 2.4.17
+
+## 2.6.12-3.2.0-M2 (2016-12-21)
+  - Special thanks to [joseblas][joseblas] for PR #85: Slick 3.2.0-M1 migration, thanks!
+  - Special thanks to [Timothy Klim][timothyklim] for PR #86: Upgrade slick to 3.2.0-M2, thanks!
+  - Slick 3.2.0-M2 test release
+  - Scala 2.11.8 and 2.12.1 build
+  - Only availabe on Bintray's JCenter
+  - The following slick profiles are supported:
+    - `slick.jdbc.PostgresProfile$`
+    - `slick.jdbc.MySQLProfile$`
+    - `slick.jdbc.H2Profile$`
+    - `slick.jdbc.OracleProfile$`
+
+## 2.6.12 (2016-12-20)
+  - Akka 2.4.14 -> 2.4.16
+
+## 2.6.11 (2016-12-09)
+  - Merged PR #3 [Sergey Kisel][skisel] - Freeslick support to use it with Oracle, thanks!
+
+## 2.6.10 (2016-11-22)
+  - Akka 2.4.13 -> 2.4.14
+
+## 2.6.9 (2016-11-20)
+  - Akka 2.4.12 -> 2.4.13
+
+## 2.6.8 (2016-11-03)
+  - Akka 2.4.10 -> 2.4.12
+  - Fixed 'Snapshot storage BLOB handling' by [Sergey Kisel][skisel], thanks!
+  - Filter out events that have already been deleted.
+  - Removed the _non-official_ and __never-to-be-used__ bulk loading interface.
+  - Support for the new queries `CurrentEventsByTagQuery2` and `EventsByTagQuery2`, please read the akka-persistence-query documentation to see what has changed.
+  - The akka-persistence-jdbc plugin only supports the `akka.persistence.query.NoOffset` and the `akka.persistence.query.Sequence` offset types.
+  - There is no support for the `akka.persistence.query.TimeBasedUUID` offset type. When used, akka-persistence-jdbc will throw an IllegalArgumentException if offered to the read-journal.
+
+## 2.6.7 (2016-09-07)
+  - Merged PR #75 [jroper][jroper] - Removed binary dependency on slick-extensions, thanks!
+  - Please note, slick-extensions 3.1.0 are open source, but the license didn't change, so you cannot use it for free, you still need a [Lightbend Subscription](https://www.lightbend.com/platform/subscription).
+  - Akka 2.4.9 -> 2.4.10
+
+## 2.6.6 (2016-08-22)
+  - Merged PR #66 [monktastic][monktastic], eventsByPersistenceId should terminate when toSequenceNr is reached, thanks!
+
+## 2.6.5 (2016-08-20)
+  - Akka 2.4.9-RC2 -> 2.4.9
+
+## 2.6.5-RC2 (2016-08-06)
+  - Akka 2.4.9-RC1 -> 2.4.9-RC2
+
+## 2.6.5-RC1 (2016-08-03)
+  - Akka 2.4.8 -> 2.4.9-RC1
+
+## 2.6.4 (2016-07-30)
+  - Merged PR #62 [jtysper][jtysper], Fix Oracle support, thanks!
+
+## 2.6.3 (2016-07-27)
+  - Merged PR #61 [Nikolay Tatarinov][rockjam], Sql optimizations, thanks!
+
+## 2.6.2 (2016-07-26)
+  - Fix for issue #60 where an immutable.Vector was trying to be matched by the serializer in TrySeq stage.
+
+## 2.6.1 (2016-07-23)
+  - Support for the __non-official__ bulk loading interface [akka.persistence.query.scaladsl.EventWriter](https://github.com/dnvriend/akka-persistence-query-writer/blob/master/src/main/scala/akka/persistence/query/scaladsl/EventWriter.scala)
+    added. I need this interface to load massive amounts of data, that will be processed by many actors, but initially I just want to create and store one or
+    more events belonging to an actor, that will handle the business rules eventually. Using actors or a shard region for that matter, just gives to much
+    actor life cycle overhead ie. too many calls to the data store. The `akka.persistence.query.scaladsl.EventWriter` interface is non-official and puts all
+    responsibility of ensuring the integrity of the journal on you. This means when some strange things are happening caused by wrong loading of the data,
+    and therefore breaking the integrity and ruleset of akka-persistence, all the responsibility on fixing it is on you, and not on the Akka team.
+
+## 2.6.0 (2016-07-17)
+  - Removed the `deleted_to` and `created` columns of the `journal` table to become compatible with
+   `akka-persistence-query` spec that states that all messages should be replayed, even deleted ones
+  - New schema's are available for [postgres][postgres-schema], [mysql][mysql-schema] and [h2][h2-schema]
+  - No need for Query Publishers with the new akka-streams API
+  - Codacy code cleanup
+  - There is still no support for Oracle since the addition of the ordering SERIAL column which Oracle does not support. Help to add Oracle support is appreciated.
+
+## 2.5.2 (2016-07-03)
+  - The `eventsByTag` query should now be fixed.
+
+## 2.5.1 (2016-07-03)
+  - There is no 2.5.1; error while releasing
+
+## 2.5.0 (2016-06-29)
+  - Changed the database schema to include two new columns, an `ordering` and a `deleted` column. Both fields are needed
+    to support the akka-persistence-query API. The `ordering` column is needed to register the total ordering of events
+    an is used for the offset for both `*byTag` queries. The deleted column is not yet used.
+  - Known issue: will not work on Oracle (yet).
+
+## 2.4.1 (2016-06-20)
+  - Merged PR #57 [Filipe Cristóvão][fcristovao], Added support for the H2 database, thanks!  
+
+## 2.4.0 (2016-06-19)
+  - Merged PR #55 [Filipe Cristóvão][fcristovao], Redesign of the serializer/deserializer to make it possible to override it to implement your own serialization strategy, thanks!  
+  - This is potentially a breaking change for users that implement there own DAO or extend and override some of the features of the default one:
+    1. The DAO package has been change from `akka.persistence.jdbc.dao.bytea` to `akka.persistence.jdbc.dao.bytea.journal`
+    2. The DAOs constructor has changed from (db: Database, profile: JdbcProfile, cfg: JournalConfig) to (db: Database, profile: JdbcProfile, cfg: JournalConfig, serialization: Serialization), so it gets the akka.serialization.Serialization injected.
+  - Removed the `jdbc-journal.serialization`, `jdbc-snapshot-store.serialization` and `jdbc-read-journal.serialization` setting as the DAOs have to implement their own serialization strategy.
+  - The following interfaces `akka.persistence.jdbc.dao.JournalDao`, `akka.persistence.jdbc.dao.ReadJournalDao` and `akka.persistence.jdbc.dao.SnapshotDao` have been changed as the DAOs have to implement their own strategy, they'll have to work with `AtomicWrite`, `PersistentRepr` and `Any` as types.   
+
+## 2.3.3 (2016-06-13)
+  - Fix for the async query `eventsByTag` that failed when using an Oracle database.
+
+## 2.3.2 (2016-06-12)
+  - This release has a configuration how the the slick database driver gets resolved. The following driver names must be used:
+    - `slick.driver.PostgresDriver$`
+    - `slick.driver.MySQLDriver$`
+    - `com.typesafe.slick.driver.oracle.OracleDriver$`
+  - The journal, snapshot and readjournal plugins now all use defaults as stated in the reference.conf, it is not necessary to define properties when using a plugin-id that has not been defined in reference.conf          
+
+## 2.3.1 (2016-06-10)
+  - Async queries should take a max number of elements from the result set according to the
+  `jdbc-read-journal.max-buffer-size` configuration. This should result in better memory usage and better IO performance.
+
+## 2.3.0 (2016-06-10)
+  - This is a feature, configuration and (maybe) API breaking release when you rely on the DAO's, my apologies.
+  - Killed some [feature-creep], this will result in a better design of the plugin.
+    - Removed support for the Varchar (base64/text based serialization),
+    - Removed support for the in-memory storage, please use the [akka.persistence-inmemory][inmemory] plugin,
+    - Removed the queries `eventsByPersistenceIdAndTag` and `currentEventsByPersistenceIdAndTag` as they are not supported by Akka natively and can be configured by filtering the event stream.
+  - Implemented async queries, fixes issue #53 All async queries do not work as expected
+  - Implemented akka persistence plugin scoping strategy, fixes issue #42 Make it possible to have multiple instances of the plugin (configured differently)
+
+## 2.2.25 (2016-06-08)
+  - Merged PR #54 [Charith Ellawala][ellawala] Honour the schemaName setting for the snapshot table, thanks!
+  - Compiling for Java 8 as Akka 2.4.x dropped support for Java 6 and 7 and only works on Java 8 and above  
+
+## 2.2.24 (2016-06-05)
+  - Akka 2.4.6 -> 2.4.7
+
+## 2.2.23 (2016-05-25)
+  - Akka 2.4.5 -> 2.4.6
+
+## 2.2.22 (2016-05-18)
+  - Merged PR #52 [Gopal Shah][shah] for issue [#44 - Unable to differentiate between persistence failures and serialization issues](https://github.com/dnvriend/akka-persistence-jdbc/issues/51), thanks!
+  - Akka 2.4.4 -> 2.4.5
+
+## 2.2.21 (2016-04-30)
+  - Disabled the default dependency on HikariCP-Java6 v2.3.7,
+  - Added dependency on HikariCP v2.4.6 for better performance and bug fixes
+
+## 2.2.20 (2016-04-29)
+  - Merged PR #50 [Andrey Kouznetsov][kouznetsov] for issue [#44 - Leaking connections](https://github.com/dnvriend/akka-persistence-jdbc/issues/44), thanks!
+
+## 2.2.19 (2016-04-26)
+  - Merged PR #46 [Andrey Kouznetsov][kouznetsov] Significant performance boost by using compiled queries, thanks!
+  - Merged PR #47 [Andrey Kouznetsov][kouznetsov] Ability to get Database instance from JNDI, thanks!
+  - **_Disable the async queries as they are implemented very sketchy, please use the synchronous query API with client side polling._**  
+
+## 2.2.18 (2016-04-19)
+  - Text based serialization formats
+
+## 2.2.17 (2016-04-14)
+  - Fix for [Issue #41 - Provide a way to shut-down connections explicitly](https://github.com/dnvriend/akka-persistence-jdbc/issues/41), the database connections will be automatically shut down when the ActorSystem shuts down when calling `system.terminate()` in which `system` is the ActorSystem instance.
+  - Akka 2.4.3 -> 2.4.4
+
+## 2.2.16 (2016-04-01)
+  - Akka 2.4.2 -> 2.4.3
+
+## 2.2.15 (2016-03-18)
+  - Merged PR #37 [William Turner][turner] Make offset sequential on eventsByTag queries, thanks!
+
+## 2.2.14 (2016-03-17)
+  - Determine events where appropriate by using an offset using the query api was not tested and thus the implementation was incorrect. This has been corrected and the documentation altered where appropriate.
+
+## 2.2.13 (2016-03-17)
+  - Release to enable Bintray to sync with JCenter, so no big changes here  
+
+## 2.2.12 (2016-03-17)
+  - Added the appropriate Maven POM resources to be publishing to Bintray's JCenter
+  - Refactored the akka-persistence-query interfaces, integrated it back again in one jar, for jcenter deployment simplicity
+
+## 2.2.11 (2016-03-09)
+  - Journal and SnapshotDAO implementation are configurable, when you need to implement your own persistency strategy,
+  - Enable/Disable Serialization, the default journal and snapshot DAO rely on serialization, only disable when you known what you are doing,
+  - Scala 2.11.7 -> 2.11.8
+
+## 2.2.10 (2016-03-04)
+  - Fix for parsing the schema name configuration for the `deleted_to` and `snapshot` table configuration.  
+
+## 2.2.9 (2016-03-03)
+  - Fix for propagating serialization errors to akka-persistence so that any error regarding the persistence of messages will be handled by the callback handler of the Persistent Actor; `onPersistFailure`.  
+
+## 2.2.8 (2016-02-18)
+  - Added InMemory option for journal and snapshot storage, for testing
+
+## 2.2.7 (2016-02-17)
+  - Akka 2.4.2-RC3 -> 2.4.2
+
+## 2.2.6 (2016-02-13)
+  - akka-persistence-jdbc-query 1.0.0 -> 1.0.1
+
+## 2.2.5 (2016-02-13)
+  - Akka 2.4.2-RC2 -> 2.4.2-RC3
+
+## 2.2.4 (2016-02-08)
+  - Compatibility with Akka 2.4.2-RC2
+  - Refactored the akka-persistence-query extension interfaces to its own jar: `"com.github.dnvriend" %% "akka-persistence-jdbc-query" % "1.0.0"`
+
+## 2.2.3 (2016-01-29)
+  - Refactored the akka-persistence-query package structure. It wasn't optimized for use with javadsl. Now the name of the ReadJournal is `JdbcReadJournal` for both Java and Scala, only the package name has been changed to reflect which language it is for.
+  - __Scala:__ akka.persistence.jdbc.query.journal.`scaladsl`.JdbcReadJournal
+  - __Java:__ akka.persistence.jdbc.query.journal.`javadsl`.JdbcReadJournal
+
+## 2.2.2 (2016-01-28)
+  - Support for looking up DataSources using JNDI
+
+## 2.2.1 (2016-01-28)
+  - Support for the akka persistence query JavaDSL
+
+## 2.2.0 (2016-01-26)
+  - Compatibility with Akka 2.4.2-RC1
+
+## 2.1.2 (2016-01-25)
+  - Support for the `currentEventsByPersistenceIdAndTag` and `eventsByPersistenceIdAndTag` queries
+
+## 2.2.1 (2016-01-24)
+  - Support for the `eventsByTag` live query
+  - Tags are now separated by a character, and not by a tagPrefix
+  - Please note the configuration change.
+
+## 2.1.0 (2016-01-24)
+ - Support for the `currentEventsByTag` query, the tagged events will be sorted by event sequence number.
+ - Table column names are configurable.
+ - Schema change for the journal table, added two columns, `tags` and `created`, please update your schema.
+
+## 2.0.4 (2016-01-22)
+ - Using the typesafe config for the Slick database configuration,
+ - Uses HikariCP as the connection pool,
+ - Table names and schema names are configurable,
+ - Akka Stream 2.0.1 -> 2.0.1
+ - Tested with Oracle XE
+
+## 2.0.3 (2016-01-18)
+ - Optimization for the `eventsByPersistenceId` and `allPersistenceIds` queries.
+
+## 2.0.2 (2016-01-17)
+ - Support for the `eventsByPersistenceId` live query
+
+## 2.0.1 (2016-01-17)
+ - Support for the `allPersistenceIds` live query
+
+## 2.0.0 (2016-01-16)
+ - A complete rewrite using [slick][slick] as the database backend, breaking backwards compatibility in a big way.
+
 ## 1.2.2 (2015-10-14)
  - Merged PR #28 [Andrey Kouznetsov](https://github.com/prettynatty) Removing Unused ExecutionContext, thanks!
 
