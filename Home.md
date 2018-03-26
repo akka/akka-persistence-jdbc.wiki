@@ -13,12 +13,6 @@ By setting the appropriate Journal and SnapshotStore classes in the application.
 * MySQL        (tested, works on 5.7 MySQL Community Server (GPL))
 * Oracle XE    (tested, works on Oracle XE 11g r2)
 
-**Start of Disclaimer:**
-
-> This plugin should not be used in production, ever! For a good, stable and scalable solution use [Apache Cassandra](http://cassandra.apache.org/) with the [akka-persistence-cassandra plugin](https://github.com/akka/akka-persistence-cassandra) Only use this plug-in for study projects and proof of concepts. Please use Docker and [library/cassandra](https://registry.hub.docker.com/u/library/cassandra/) You have been warned! 
-
-**End of Disclaimer**
-
 # Code of Conduct
 **Contributors all agree to follow the [W3C Code of Ethics and Professional Conduct](http://www.w3.org/Consortium/cepc/).**
 
